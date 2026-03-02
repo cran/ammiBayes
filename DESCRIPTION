@@ -1,36 +1,40 @@
 Package: ammiBayes
 Type: Package
-Title: Bayesian Ammi Model for Continuous Data
-Version: 1.0-3
-Date: 2025-04-19
+Title: Bayesian Ammi Model for Continuous Data with or without Additive
+        and Dominance Effect
+Version: 2.1-1
+Date: 2026-02-26
 Maintainer: Fabio M. Correa <fmcron@protonmail.com>
-Authors@R: c( person("Luciano A.",  "Oliveira", role="aut")
+Authors@R: c( person("Fabio M.", "Correa", role=c("aut","cre"), email="fmcron@protonmail.com", 
+   comment = c(ORCID = "0000-0002-6708-9316"))
+ , person("Luciano A.",  "Oliveira", role="aut")
  , person("Carlos P.", "Silva", role="aut")
  , person("Cristian T. E.", "Mendes", role="aut")
  , person("Alessandra Q.", "Silva", role="aut")
  , person("Joel J.", "Nuvunga", role="aut")
+ , person("Larissa C. V.", "Boas", role="aut")
  , person("Marcio", "Balestre", role="ths")
  , person("Julio S. S.", "Bueno-Filho", role="ths")
- , person("Fabio M.", "Correa", role=c("aut","cre"), email="fmcron@protonmail.com", 
-   comment = c(ORCID = "0000-0002-6708-9316"))
    )
-Author: Luciano A. Oliveira [aut],
+Author: Fabio M. Correa [aut, cre] (ORCID:
+    <https://orcid.org/0000-0002-6708-9316>),
+  Luciano A. Oliveira [aut],
   Carlos P. Silva [aut],
   Cristian T. E. Mendes [aut],
   Alessandra Q. Silva [aut],
   Joel J. Nuvunga [aut],
+  Larissa C. V. Boas [aut],
   Marcio Balestre [ths],
-  Julio S. S. Bueno-Filho [ths],
-  Fabio M. Correa [aut, cre] (<https://orcid.org/0000-0002-6708-9316>)
+  Julio S. S. Bueno-Filho [ths]
 Depends: R (>= 4.0.0)
 VignetteBuilder: R.rsp
 Imports: lattice, latticeExtra, distfree.cr, coda, spam, movMF, msm,
         bayesplot, Hmisc
 Suggests: ggpubr, R.rsp
-Description: Flexible multi-environment trials analysis via MCMC method for Additive Main Effects and Multiplicative Model (AMMI) for continuous data. 
+Description: Flexible multi-environment trials analysis via MCMC method for Additive Main Effects and Multiplicative Interaction Model (AMMI) for continuous data. 
  Biplot with the averages and regions of confidence can be generated. The chains run in parallel on Linux systems and run serially on Windows.
 License: GPL (>= 2)
 NeedsCompilation: no
-Packaged: 2025-04-19 18:59:57 UTC; fmcron
+Packaged: 2026-03-02 09:44:08 UTC; fmcron
 Repository: CRAN
-Date/Publication: 2025-04-19 19:22:05 UTC
+Date/Publication: 2026-03-02 10:00:02 UTC

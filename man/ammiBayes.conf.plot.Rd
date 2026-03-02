@@ -18,7 +18,7 @@ ammiBayes.conf.plot(model, conf=0.95, pars.gen=NULL, pars.env=NULL,
               border.gen="transparent", border.env="transparent", 
               cex.env=1, cex.gen=1, lty.gen=1, lty.env=1, 
               lwd.gen=1, lwd.env=1, xlab, ylab, col.grid="grey", 
-              lty.grid=2, lwd.grid=1, change.signal=FALSE, 
+              lty.grid=2, lwd.grid=1, change.signal=FALSE, change.scale=0.1,
               plot.gen=TRUE, plot.env=TRUE)
 
 }
@@ -49,9 +49,10 @@ ammiBayes.conf.plot(model, conf=0.95, pars.gen=NULL, pars.env=NULL,
   \item{col.grid}{Define the color for the grid. Default is "grey"}    
   \item{lty.grid}{Line type of grid. Default is 2}
   \item{lwd.grid}{Line width of grid. Default is 1}   
-  \item{change.signal}{Changes the signal of the chain for better visualization of the sample. By default is FALSE}
+  \item{change.signal}{Changes the signal of the chain for better visualization. By default is FALSE}
+	\item{change.scale}{When change.signal=TRUE the scale can be changed. By default it is 0.05}
   \item{plot.gen}{Plot effects of genotypes. By default is TRUE}
-  \item{plot.env}{PLot effects of environment. By default is TRUE}     
+  \item{plot.env}{Plot effects of environment. By default is TRUE}     
 }
 
 \details{
@@ -75,7 +76,7 @@ Plos One, v. 10, p. e0131414, 2015. doi: https://doi.org/10.1371/journal.pone.01
         Joel J. Nuvunga \cr
         Marcio Balestre \cr
         Julio S. S. Bueno-Filho \cr
-		Fabio M. Correa
+		   Fabio M. Correa
 }
 
 

@@ -6,6 +6,7 @@ bibentry(bibtype  = "Manual",
                    Carlos Pereira da Silva,
                    Cristian Tiago Erazo Mendes,
                    Alessandra Querino da Silva,
+                   Larissa C. V. Boas,
                    Joel Jorge Nuvunga,
                    Marcio Balestre,
                    Julio Silvio de Sousa Bueno Filho,
@@ -15,7 +16,7 @@ bibentry(bibtype  = "Manual",
 
          textVersion =
          paste("Oliveira, L.A; Silva, C.P.; Mendes, C.T.E.; Silva, A.Q.; Nuvunga, J.J.; Balestre, M.; Bueno Filho, J.S.S.; and Correa, F.M. (", version$year, ").",
-               "Bayesian AMMI for continuous data.")               
+               "Bayesian Ammi Model for Continuous Data with or without Dominance Effect.")               
          )
 
 citFooter("Lots of time and effort were invested in creating ammiBayes package.",

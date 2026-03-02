@@ -1,8 +1,20 @@
+2026-02-26 vs. 2.1-1 - Fabio Mathias Correa <fmcron@protonmail.com>
+  * Inclusion of ammiDominance dataset
+
+
+2025-12-20 vs. 2.1-0 - Fabio Mathias Correa <fmcron@protonmail.com>
+  * Improvements in the ammiBayes.gen.plot
+  * Improvements in the ammiBayes.conf.plot
+
+2024-07-12 vs. 2.0-0 - Fabio Mathias Correa <fmcron@protonmail.com>
+  * Inclusion of the AMMIGBlup and AMMIGBlup-D algorithms
+  * Inclusion of the function detect.interaction
+  * Inclusion of the author: Larissa Carvalho Villas Boas
+
 2024-01-02 vs. 1.0-1 - Fabio Mathias Correa <fmcron@protonmail.com>
   * Fixing minor bugs 
 
 2022-14-03 vs. 1.0-2 - Fabio Mathias Correa <fmcron@protonmail.com> 
-  * Fabio M. Correa
    * Improvement of the documentation
    * Inclusion of authors:
     - Luciano Antonio de Oliveira
@@ -10,8 +22,6 @@
     - Joel Jorge Nuvunga 
     - Marcio Balestre
 
-2025-12-04 vs. 1.0-3 - Fabio Mathias Correa <fmcron@protonmail.com>
-  * Improvements in the ammiBayes.gen.plot
 
  
 

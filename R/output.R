@@ -9,8 +9,16 @@ summary.ammiBayes <- function(object, ...){
 
 	compvar <- data.frame(Mean=round(medias,4), St.dev=round(sdc,4), 
 												LI=round(limites[,1],4), LS=round(limites[,2],4))
+   
+	if(object$algorithm!="AMMIGBlupD"){
+
 	rownames(compvar) <- c("Var.gen", "Var.error")
 	colnames(compvar) <- c("Mean", "St.dev", "LI(2.5%)", "LS(97.5%)")
+	}
+	else {
+	rownames(compvar) <- c("Var. aditive", "Var. dominance", "Var. error")
+	colnames(compvar) <- c("Mean", "St.dev", "LI(2.5%)", "LS(97.5%)")
+	}
 
 	medias.lamb <- colMeans(object$output[[1]]$L)
 	sdc.lamb <- apply(object$output[[1]]$L,2,sd)
