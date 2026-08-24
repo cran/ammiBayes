@@ -1,3 +1,9 @@
+2026-08-23 vs. 2.2.0 - Fabio Mathias Correa <fmcron@protonmail.com>
+  * Inclusion of the Bayesian Mahalanobis Distance Index
+    - sm.index
+    - ammiBayes.sm.plot
+  * Inclusion of the author: Diogenes Ferreira Filho
+
 2026-02-26 vs. 2.1-1 - Fabio Mathias Correa <fmcron@protonmail.com>
   * Inclusion of ammiDominance dataset
 
