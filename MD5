@@ -1,6 +1,6 @@
 0985356fafcd1d86d475584e4fb0d62b *COPYING
-e4dc2d7ff157cb7d66d0ba1186b395a8 *ChangeLog
-639e6e6d286b614307ae72916ef0f6d1 *DESCRIPTION
+151aca6787f8de46acfe92d15f37ee29 *ChangeLog
+0221639857f88813e24a8368120c79b3 *DESCRIPTION
 6ccc94c12441cdb3bc9dc68c6e49b63e *NAMESPACE
 9a187e3fc9b06c9f1782fc68c25a359b *R/graphics.R
 153a264373231d14e6ffa8d508d53e8a *R/interaction.R
@@ -10,7 +10,7 @@ fc2477e9fcfe1527492870e65966ce3c *R/output.R
 fe0656657ae483466d21c47bd27b09cb *build/vignette.rds
 480a79ee538dcd6c9a34ed9ad412cc3e *data/ammiData.rda
 93aa7fa1df40693554cfee053778519d *data/ammiDominance.RData
-d48f6a9b918d1cb28a0b564587472181 *inst/CITATION
+cbfd4fca2a302d009bee4718c048b48c *inst/CITATION
 fa60e83b193d0db4e7176b072cff1584 *inst/COPYRIGHTS
 47fa9b0db6a3d044801d04669a9aabf5 *inst/doc/vignette.pdf
 6cc58c8d9cdefa5eac3c7d21777a097b *inst/doc/vignette.pdf.asis

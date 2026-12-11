@@ -2,8 +2,8 @@ Package: ammiBayes
 Type: Package
 Title: Bayesian Ammi Model for Continuous Data with or without Additive
         and Dominance Effect
-Version: 2.2-0
-Date: 2026-08-23
+Version: 2.2-1
+Date: 2026-12-11
 Maintainer: Fabio M. Correa <fmcron@protonmail.com>
 Authors@R: c( person("Fabio M.", "Correa", role=c("aut","cre"), email="fmcron@protonmail.com", 
    comment = c(ORCID = "0000-0002-6708-9316"))
@@ -38,6 +38,6 @@ Description: Flexible multi-environment trials analysis via MCMC method for Addi
  Biplot with the averages and regions of confidence can be generated. The chains run in parallel on Linux systems and run serially on Windows.
 License: GPL (>= 2)
 NeedsCompilation: no
-Packaged: 2026-08-24 13:33:13 UTC; fmcron
+Packaged: 2026-12-11 18:16:46 UTC; fmcron
 Repository: CRAN
-Date/Publication: 2026-08-24 16:50:12 UTC
+Date/Publication: 2026-12-11 19:52:07 UTC

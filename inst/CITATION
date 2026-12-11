@@ -1,28 +1,35 @@
 citHeader("To cite ammiBayes in publications use:")
 
-bibentry(bibtype  = "Manual",
-         title  = "Bayesian AMMI for continuous data.",
-         author = "Luciano Antonio de Oliveira,
-                   Carlos Pereira da Silva,
-                   Cristian Tiago Erazo Mendes,
-                   Alessandra Querino da Silva,
-                   Larissa C. V. Boas,
-                   Joel Jorge Nuvunga,
-                   Marcio Balestre,
-                   Julio Silvio de Sousa Bueno Filho,
-                   Fabio Mathias Correa",
-         organization = "Universidade Federal de Lavras, Universidade Federal da Grande Dourados, Eduardo Mondlane University, and University of the Free State",
-         year         = version$year,
+year <- sub("-.*", "", meta$Date)
+if (!length(year) || is.na(year)) year <- format(Sys.Date(), "%Y")
+note <- sprintf("R package version %s", meta$Version)
 
-         textVersion =
-         paste("Oliveira, L.A; Silva, C.P.; Mendes, C.T.E.; Silva, A.Q.; Nuvunga, J.J.; Balestre, M.; Bueno Filho, J.S.S.; and Correa, F.M. (", version$year, ").",
-               "Bayesian Ammi Model for Continuous Data with or without Dominance Effect.")               
-         )
+bibentry(bibtype = "Manual",
+         title   = "ammiBayes: Bayesian AMMI Model for Continuous Data with or without Dominance Effect",
+         author  = c(
+           person("Fabio M.", "Correa", role = c("aut", "cre")),
+           person("Luciano A.", "Oliveira", role = "aut"),
+           person("Carlos P.", "Silva", role = "aut"),
+           person("Cristian T. E.", "Mendes", role = "aut"),
+           person("Alessandra Q.", "Silva", role = "aut"),
+           person("Joel J.", "Nuvunga", role = "aut"),
+           person("Larissa C. V.", "Boas", role = "aut"),
+           person("Marcio", "Balestre", role = "ths"),
+           person("Diogenes F.", "Filho", role = "ths"),
+           person("Julio S. S.", "Bueno-Filho", role = "ths")
+         ),
+         organization = "Universidade Federal de Lavras, Universidade Federal da Grande Dourados, Eduardo Mondlane University, and University of the Free State",
+         year = year,
+         note = note,
+
+         textVersion = paste0(
+           "Correa, F.M.; Oliveira, L.A.; Silva, C.P.; Mendes, C.T.E.; ",
+           "Silva, A.Q.; Nuvunga, J.J.; Boas, L.C.V. (", year, "). ",
+           "ammiBayes: Bayesian AMMI Model for Continuous Data with or ",
+           "without Dominance Effect. ", note, ".")
+)
 
 citFooter("Lots of time and effort were invested in creating ammiBayes package.",
           "Please, cite it when using it together with R.",
           "See also", sQuote("citation()"),
           "for citing R.")
-          
-          
-

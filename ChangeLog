@@ -1,3 +1,7 @@
+2026-12-11 vs. 2.2.0 - Fabio Mathias Correa <fmcron@protonmail.com>
+  * Correction of author names in the package citation
+
+
 2026-08-23 vs. 2.2.0 - Fabio Mathias Correa <fmcron@protonmail.com>
   * Inclusion of the Bayesian Mahalanobis Distance Index
     - sm.index
